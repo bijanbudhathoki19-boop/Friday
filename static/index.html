@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>FRIDAY // Personal Command Center</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body data-color="iron">
+  <div class="noise"></div>
+  <header>
+    <div class="brand"><span class="brand-core">F</span><div><b>FRIDAY</b><small>PERSONAL COMMAND SYSTEM</small></div></div>
+    <div class="header-status"><i></i><span id="connection">SYSTEM ONLINE</span></div>
+    <button id="settings" class="header-btn">SETTINGS</button>
+  </header>
+  <main>
+    <aside class="left-panel panel">
+      <p class="label">QUICK COMMANDS</p>
+      <button class="quick" data-command="What time is it?"><span>01</span>Current time</button>
+      <button class="quick" data-command="Check my laptop status"><span>02</span>Laptop status</button>
+      <button class="quick" data-command="Show my reminders"><span>03</span>Reminders</button>
+      <button class="quick" data-command="What is on my screen?"><span>04</span>Screen analysis</button>
+      <button class="quick" data-command="Search the web for latest technology news"><span>05</span>Web search</button>
+      <p class="label">CONVERSATIONS</p>
+      <button id="new-session" class="new-session">+ NEW SESSION</button>
+      <div id="sessions" class="sessions"></div>
+      <div class="hands"><b>HANDS-FREE</b><small>Say “Friday” to activate.</small><button id="free">ACTIVATE</button></div>
+    </aside>
+    <section class="center">
+      <div class="core-wrap">
+        <div class="ring ring-a"></div><div class="ring ring-b"></div><div class="ring ring-c"></div>
+        <div id="core" class="core"><div class="core-inner">F</div></div>
+        <p id="state" class="state">STANDING BY</p>
+      </div>
+      <div class="chat panel">
+        <div class="chat-head"><div><b>FRIDAY LINK</b><small id="session-title">NEW SESSION</small></div><button id="export">EXPORT</button><button id="clear">CLEAR</button></div>
+        <div id="log" class="log"><div id="empty" class="empty"><b>FRIDAY ONLINE</b><span>Awaiting your command.</span></div></div>
+        <form id="form" class="composer">
+          <input id="text" placeholder="ENTER COMMAND..." autocomplete="off">
+          <button id="mic" type="button" title="Voice input">MIC</button>
+          <button class="send">SEND</button>
+        </form>
+      </div>
+    </section>
+    <aside class="right-panel panel">
+      <p class="label">SYSTEM STATUS</p>
+      <div class="meter"><span>CORE</span><b id="core-status">ONLINE</b><i></i></div>
+      <div class="meter"><span>VOICE</span><b id="voice-status">READY</b><i></i></div>
+      <div class="meter"><span>OLLAMA</span><b id="ollama-status">CHECKING</b><i></i></div>
+      <p class="label">COLOR MATRIX</p>
+      <div class="colors">
+        <button data-color="iron" class="active" aria-label="Iron red"></button>
+        <button data-color="blue" aria-label="Arc blue"></button>
+        <button data-color="green" aria-label="Green"></button>
+        <button data-color="purple" aria-label="Purple"></button>
+      </div>
+      <div class="tip"><b>VOICE COMMANDS</b><br>“Set a reminder in 20 minutes.”<br>“Open Calculator.”<br>“Look at my screen.”</div>
+    </aside>
+  </main>
+  <div id="settings-modal" class="modal">
+    <div class="modal-box"><h2>OPERATOR PROFILE</h2>
+      <label>Your name<input id="profile-name" maxlength="60"></label>
+      <label>FRIDAY calls you<input id="call-name" maxlength="30"></label>
+      <label>Voice<select id="profile-voice"><option value="af_heart">Warm female</option><option value="bf_emma">British female</option><option value="am_adam">Male</option><option value="bm_george">British male</option></select></label>
+      <div class="modal-actions"><button id="cancel-settings">CANCEL</button><button id="save-settings">SAVE</button></div>
+    </div>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

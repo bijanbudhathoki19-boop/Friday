@@ -1,0 +1,9 @@
+ddgs
+fastapi
+faster-whisper
+kokoro
+numpy
+ollama
+Pillow
+psutil
+uvicorn
